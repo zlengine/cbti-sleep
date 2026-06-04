@@ -5,10 +5,14 @@ import { traeBadgePlugin } from 'vite-plugin-trae-solo-badge';
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/cbti-sleep/',
+  base: process.env.NODE_ENV === 'production' ? '/cbti-sleep/' : '/',
   build: {
     sourcemap: 'hidden',
   },
+  server: {
+    port: 5173,
+  },
+  envDir: '.',
   plugins: [
     react({
       babel: {
