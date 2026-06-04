@@ -14,7 +14,7 @@ export default function Layout() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[var(--color-bg-primary)] text-[var(--color-text-primary)]">
+    <div className="relative z-10 min-h-screen bg-[var(--color-bg-primary)] text-[var(--color-text-primary)]">
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[rgba(15,15,45,0.8)] backdrop-blur-xl border-b border-[var(--color-glass-border)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
